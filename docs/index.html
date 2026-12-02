@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="An Indian equity research dashboard with five evidence checks and historical price scenarios.">
-<title>Equity Desk</title><link rel="stylesheet" href="style.css"><script defer src="demo.js"></script><script defer src="app.js"></script></head>
+<title>Equity Desk</title><link rel="stylesheet" href="style.css"><script defer src="demo.js"></script><script defer src="nse.js"></script><script defer src="app.js"></script></head>
 <body><header><div class="brand"><span class="logo" aria-hidden="true">↗</span> Equity Desk</div><span class="market">INDIAN EQUITIES</span></header>
-<main><div class="intro"><div><h1>Stock research</h1><p id="source"></p></div><div class="controls"><label>Stock<select id="stock"></select></label><label class="upload">Import private snapshot<input id="import" type="file" accept=".json,application/json"></label></div></div>
+<main><div class="intro"><div><h1>Stock research</h1><p id="source"></p></div><div class="controls"><label>Stock<select id="stock"></select></label><label class="upload">Import CSV or snapshot<input id="import" type="file" accept=".csv,.json,text/csv,application/json"></label></div></div>
 <p id="status" role="status" aria-live="polite"></p>
 <div class="layout"><section class="card chart"><div class="chart-head"><div><h2 id="symbol"></h2><strong class="price" id="close"></strong></div><label>Chart period<select id="period"><option value="60">3 months</option><option value="20">1 month</option><option value="125">6 months</option></select></label></div><canvas id="candles" role="img" aria-label="Daily candlestick chart"></canvas><div id="quote" class="muted" aria-live="off"></div></section>
 <section class="card outlook"><h2>20-session outlook</h2><div id="signal"></div><p id="action"></p><dl id="scenarios"></dl><p id="validation" class="muted"></p></section></div>

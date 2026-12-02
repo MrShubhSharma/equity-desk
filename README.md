@@ -3,7 +3,15 @@
 An end-of-day stock research dashboard. Open `docs/index.html` for the offline demo.
 The three demo symbols and their prices are synthetic.
 
-## Private market data
+## Import NSE data without a brokerage account
+
+Use **Import CSV or snapshot** to open an NSE historical equity CSV or a CSV
+with Date, Open, High, Low, Close and Volume columns. Include Symbol when a file
+contains multiple stocks. NSE EQ rows are used when a Series column is present.
+A short file can draw a chart. Use at least 220 completed, recent trading
+sessions for the signal and scenarios. Imports are processed in your browser.
+
+## Private market data via Upstox
 
 Use Python 3.10 or newer. Set `UPSTOX_TOKEN` in your local shell environment using an
 Upstox token authorized for market data. Look up the stock's instrument key in the
@@ -13,7 +21,7 @@ Upstox token authorized for market data. Look up the stock's instrument key in t
 python research.py --symbol RELIANCE --instrument 'NSE_EQ|INE002A01018'
 ```
 
-Open the dashboard and choose **Import private snapshot** to load
+Open the dashboard and choose **Import CSV or snapshot** to load
 `private/stock.json`. The browser reads the file locally and makes no upload.
 Keep broker data in the ignored `private/` directory. Run the command again to refresh.
 The provider request uses completed days through yesterday in India.
